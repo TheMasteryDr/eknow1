@@ -19,7 +19,6 @@ import {
   getSiteSettings,
 } from "@/lib/site-data";
 import { buildWhatsAppUrl } from "@/lib/utils";
-import { HeroMarketCanvas } from "@/components/charts/HeroMarketCanvas";
 import { StrategyDiagram } from "@/components/charts/StrategyDiagram";
 import { PositionSizeCalculator } from "@/components/tools/PositionSizeCalculator";
 import { FaqAccordion } from "@/components/faq/FaqAccordion";
@@ -102,7 +101,13 @@ export default async function HomePage() {
             </div>
 
             <div className="min-w-0 lg:col-span-6">
-              <HeroMarketCanvas />
+              <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#05101A] shadow-[0_24px_64px_rgba(0,0,0,0.55)]">
+                <img
+                  src="/images/uploads/hero-fx.jpg"
+                  alt="Forex candlestick price action chart"
+                  className="aspect-[3/2] w-full object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>
