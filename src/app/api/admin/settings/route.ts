@@ -35,7 +35,7 @@ export async function PATCH(req: NextRequest) {
     create: {
       id: "default",
       siteName: rest.siteName ?? "EKnowFX",
-      tagline: rest.tagline ?? "Master the Markets. Trade with Structure.",
+      tagline: rest.tagline ?? "Master the Markets. Trade with Professionals.",
       companyDescription:
         rest.companyDescription ??
         "EKnowFX is a structured forex education, trading mentorship and market analysis institution.",

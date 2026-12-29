@@ -36,7 +36,7 @@ async function main() {
     create: {
       id: "default",
       siteName: "EKnowFX",
-      tagline: "Master the Markets. Trade with Structure.",
+      tagline: "Master the Markets. Trade with Professionals.",
       companyDescription:
         "Structured forex education, practical mentorship, and live chart analysis for beginners and developing traders.",
       primaryPhone: "+2348120476517",
@@ -58,7 +58,7 @@ async function main() {
         { label: "Traders Trained", value: "Pending Verification", note: "Confirm exact figure before enabling." },
         { label: "Core Frameworks", value: "4", note: "Zoning, SMC, Trend Analysis, Price Action" },
       ],
-      defaultSeoTitle: "EKnowFX — Master the Markets. Trade with Structure.",
+      defaultSeoTitle: "EKnowFX — Master the Markets. Trade with Professionals.",
       defaultSeoDescription:
         "Structured forex education, practical mentorship, and live trading guidance on Major FX and Gold (XAUUSD).",
       riskDisclaimer:

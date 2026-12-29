@@ -72,7 +72,7 @@ export default async function HomePage() {
               <h1 className="mt-5 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[3.5rem] lg:leading-[1.07]">
                 Master the Markets.
                 <br />
-                <span className="text-[#9AA5FF]">Trade with Structure.</span>
+                <span className="text-[#9AA5FF]">Trade with Professionals.</span>
               </h1>
 
               <p className="mt-5 max-w-lg text-base leading-relaxed text-slate-300 sm:text-lg">

@@ -14,7 +14,7 @@ export const getSiteSettings = cache(async () => {
   return {
     id: "default",
     siteName: "EKnowFX",
-    tagline: "Master the Markets. Trade with Structure.",
+    tagline: "Master the Markets. Trade with Professionals.",
     companyDescription:
       "EKnowFX is a structured forex education, trading mentorship and market analysis institution helping traders build technical clarity, risk discipline, and an independent process.",
     primaryPhone: "+2348120476517",
@@ -33,7 +33,7 @@ export const getSiteSettings = cache(async () => {
     announcementLink: null as string | null,
     showVerifiedStats: false,
     verifiedStatsJson: null as unknown,
-    defaultSeoTitle: "EKnowFX — Master the Markets. Trade with Structure.",
+    defaultSeoTitle: "EKnowFX — Master the Markets. Trade with Professionals.",
     defaultSeoDescription:
       "Develop the knowledge, discipline and practical trading skills to navigate the financial markets through structured education, expert mentorship and real-time market analysis.",
     riskDisclaimer: DEFAULT_RISK_DISCLAIMER,
