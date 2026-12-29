@@ -333,9 +333,9 @@ async function main() {
     });
   }
 
-  // 5. Team Members (Remove Moses Oladoye, add Hussain Omotolani)
+  // 5. Team Members (Remove Moses Oladoye & Hussain Omotolani, add Joy-Annabel Iriobevbudu)
   await prisma.teamMember.deleteMany({
-    where: { slug: "moses-oladoye" },
+    where: { slug: { in: ["moses-oladoye", "hussain-omotolani", "hussein-omotola"] } },
   });
 
   const team = [
@@ -391,16 +391,16 @@ async function main() {
       verificationNote: "Historical role from previous website. Upload verified portrait and confirm bio in Admin.",
     },
     {
-      slug: "hussain-omotolani",
-      name: "Hussain Omotolani",
-      role: "Analyst",
-      branch: "Market Analysis",
+      slug: "joy-annabel-iriobevbudu",
+      name: "Joy-Annabel Iriobevbudu",
+      role: "Customer Representative",
+      branch: "Client Support & Admissions",
       imageUrl: null,
       shortBio:
-        "EKnowFX Market Analyst supporting technical chart studies, live setups, and multi-timeframe analysis.",
+        "EKnowFX Customer Representative assisting prospective and enrolled students with inquiries, onboarding, and support.",
       fullBio:
-        "Hussain Omotolani serves as an Analyst on the EKnowFX team, contributing multi-timeframe technical chart studies, price action analysis, and learner mentorship. Portrait and expanded biography can be updated in the Admin Dashboard.",
-      expertise: ["Technical Charting", "Price Action"],
+        "Joy-Annabel Iriobevbudu serves as a Customer Representative on the EKnowFX team, supporting prospective students, enrollment guidance, and client communications. Portrait and expanded biography can be updated in the Admin Dashboard.",
+      expertise: ["Student Support", "Client Relations"],
       featured: true,
       sortOrder: 4,
       status: "PUBLISHED" as const,
